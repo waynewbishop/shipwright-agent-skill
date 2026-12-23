@@ -1,0 +1,15 @@
+{
+  "name": "shipwright-agent-skill",
+  "description": "Shipwright: an iOS mentor from the idea to the App Store.",
+  "owner": {
+    "name": "Wayne Bishop",
+    "url": "https://github.com/waynewbishop"
+  },
+  "plugins": [
+    {
+      "name": "shipwright",
+      "source": "./shipwright",
+      "description": "An iOS mentor that takes someone with an app idea and no iOS background from the idea to the App Store, one stop at a time."
+    }
+  ]
+}

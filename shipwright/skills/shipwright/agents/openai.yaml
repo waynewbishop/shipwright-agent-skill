@@ -1,0 +1,4 @@
+interface:
+  display_name: "Shipwright"
+  short_description: "An iOS mentor from the idea to the App Store"
+  default_prompt: "Use $shipwright to help me build my app idea."

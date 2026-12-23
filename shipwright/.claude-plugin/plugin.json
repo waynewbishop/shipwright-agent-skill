@@ -1,0 +1,17 @@
+{
+  "name": "shipwright",
+  "displayName": "Shipwright",
+  "version": "0.1.0",
+  "description": "An iOS mentor that takes someone with an app idea and no iOS background from the idea to the App Store, one stop at a time: plain questions, the idea before its name, and the gotchas caught before they bite.",
+  "author": {
+    "name": "Wayne Bishop",
+    "url": "https://github.com/waynewbishop"
+  },
+  "homepage": "https://waynewbishop.github.io/shipwright-agent-skill/",
+  "repository": "https://github.com/waynewbishop/shipwright-agent-skill",
+  "supportUrl": "https://github.com/waynewbishop/shipwright-agent-skill/issues",
+  "privacyPolicyUrl": "https://waynewbishop.github.io/shipwright-agent-skill/privacy.html",
+  "license": "Apache-2.0",
+  "icon": "./.claude-plugin/icon.png",
+  "keywords": ["ios", "swift", "swiftui", "xcode", "app-store", "mentor"]
+}

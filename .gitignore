@@ -1,0 +1,4 @@
+.DS_Store
+/shipwright/evals/results/
+__pycache__/
+dist/
