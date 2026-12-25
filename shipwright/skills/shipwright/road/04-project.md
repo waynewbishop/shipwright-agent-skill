@@ -22,13 +22,31 @@ The plumbing nobody teaches and AI quietly assumes. Code can be perfect and stil
 | Packages | Code someone else wrote that your app uses ([what a framework is](../reference/frameworks.md)) | File › Add Package Dependencies, then choose targets | Added to the app but not the widget? The widget won't build. |
 | Build settings | The fine print: oldest iOS, Swift version, how strict the compiler is | Build Settings tab; search, don't scroll | Swift 6 checks threads strictly. Main-actor warnings are lessons: stop 5 explains them. |
 
+## Save points, in Xcode
+
+Not a course in Git: a safety net, taught the first time it matters, all inside Xcode. No Terminal, no other tools.
+
+| In plain words | Apple calls it | In Xcode |
+| --- | --- | --- |
+| Keep a history of the project | A Git repository | Tick "Create Git repository on my Mac" when making the project. Already made? Integrate › New Git Repository. |
+| A save point after each step that works | A commit | Integrate › Commit, with a short note saying what changed. |
+| Go back when an experiment breaks | Discard changes | The Source Control navigator (⌘2), or right-click a file › Integrate › Discard Changes. |
+
+- Commit after each step that runs on their phone, before trying something risky.
+- The menu is Integrate in current Xcode, Source Control in older versions.
+- An online copy on GitHub is for later, and only if they want a backup or to share: Integrate › Push, after adding their account in Xcode › Settings › Accounts.
+- Branches, merges and conflicts wait until they ask.
+- The skill teaches them to commit; it never commits for them without asking.
+
+The files behind these pieces, `.xcodeproj`, `Info.plist`, `.entitlements` and the rest, are in [project-files.md](../reference/project-files.md). Open it when they meet one.
+
 ## How the skill behaves here
 
 Before writing any code that needs a capability, a usage description or a package, say so and where to click. A new target comes with a checklist: membership, App Group, packages.
 
 ## Done when
 
-Every permission has its usage description, the bundle ID is chosen and written in `DECISIONS.md`, and the app builds and runs in both Debug and Release on a phone.
+Every permission has its usage description, the bundle ID is chosen and written in `DECISIONS.md`, the app builds and runs in both Debug and Release on a phone, and the project has its first save point.
 
 ## Homework
 

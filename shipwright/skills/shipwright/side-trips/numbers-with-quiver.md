@@ -39,9 +39,24 @@ After each step ask one question: what could your app notice with this that it d
 
 ## The gotchas
 
-- Little data means wobbly answers. Say "about" and wait for a few weeks before predicting.
+- Little data means wobbly answers. Say "about", and when there isn't enough to predict, say so rather than guess. How much is enough depends on the question, not a set number of weeks.
 - Keep the maths off the main thread (stop 5).
 - Explain a result in plain words, never as a number alone.
+- Don't add Quiver for simple sums. And if what they want is beyond what Quiver does, say so plainly.
+- Check Quiver's documentation for the exact names before writing code, and never invent an API.
+
+## Before trusting a result
+
+1. Say what it predicts, in one sentence.
+2. Look at the data: units, gaps, odd values.
+3. Start with the simplest answer, like last week's average, and beat it.
+4. For anything over time, test on later dates than it learned from. Never shuffle the days.
+5. Scale the numbers before measuring distances between things.
+6. Check it on data it hasn't seen, and show how sure it is.
+
+## Try it first
+
+The [Quiver Notebook](https://github.com/waynewbishop/quiver-notebook) runs Quiver in the browser on their Mac, with practice datasets built in, no Xcode project needed. It's a good place to try an idea before it goes into the app; the same code carries over unchanged.
 
 ## Homework
 

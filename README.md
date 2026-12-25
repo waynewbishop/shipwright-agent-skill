@@ -18,11 +18,15 @@ Anyone with an app in mind: small business owners, like a florist who wants cust
 
 ## Before you set out
 
-You need a Mac that runs the current Xcode, Xcode itself (free), an iPhone or iPad to test on, and an Apple Account. The paid Apple Developer Program comes later, for TestFlight and the App Store. No Mac? Shipwright tells you on day one, so you know before you start.
+You need a Mac that runs the current Xcode, Xcode itself (free), an iPhone or iPad to test on, and an Apple Account. The paid Apple Developer Program comes later, for TestFlight and the App Store, and you may not need it at all if the app is only for your own phone. No Mac? Shipwright tells you on day one, so you know before you start.
+
+While Xcode downloads, the optional [Quiver Notebook](https://github.com/waynewbishop/quiver-notebook) gives you a first taste of Swift in the browser on your Mac, and it's where you can try number crunching before it goes into your app.
 
 ## The road
 
-Eight stops everyone takes, in order. Each one ends with something that runs on your phone.
+Eight stops, in order. Each one ends with something that runs on your phone. A stop your app doesn't need, like widgets for a notes app, is skipped, and something it can't check itself, like a test on your phone, is marked as waiting for you, never as passed.
+
+Already have an app? Shipwright looks at what's there first, keeps your README and your way of building it, and starts where the app needs help.
 
 | Stop | It asks | Apple calls it |
 | --- | --- | --- |
@@ -52,7 +56,7 @@ Then start with "I have an app idea" or "What's next on my app?". To try it for 
 
 ## Claude.ai
 
-1. Download `shipwright-<version>.zip` from the latest release. Don't unzip it.
+1. Build the ZIP from a checkout, as below (a release ZIP will be on the repository's Releases page once one is published). Don't unzip it.
 2. In Claude, open **Customize > Skills**, add the ZIP and switch the skill on.
 3. Use it in a project with your app's folder or repository connected, so it can keep `ROAD.md`.
 
@@ -70,10 +74,10 @@ Copy the [skill folder](shipwright/skills/shipwright/) to `.agents/skills/shipwr
 
 ## Repository layout
 
-- [`shipwright/skills/shipwright/SKILL.md`](shipwright/skills/shipwright/SKILL.md) is the entry point: four modes (start, continue, fix, ship), how it teaches, and its rules.
+- [`shipwright/skills/shipwright/SKILL.md`](shipwright/skills/shipwright/SKILL.md) is the entry point: five modes (start, adopt an existing app, continue, fix, ship), how it teaches, and its rules.
 - [`road/`](shipwright/skills/shipwright/road/) holds one file per stop. Claude opens only the stop you're on, so the skill stays light.
 - [`side-trips/`](shipwright/skills/shipwright/side-trips/) holds the six optional detours.
-- [`reference/`](shipwright/skills/shipwright/reference/) holds plain words to Apple's names, the gotchas, designs before code, the homework list and the documents it keeps.
+- [`reference/`](shipwright/skills/shipwright/reference/) holds plain words to Apple's names, the gotchas, the project's special files, designs before code, the homework list and the documents it keeps.
 - [`templates/`](shipwright/skills/shipwright/templates/) holds the starting `ROAD.md`, `README.md` and `DECISIONS.md`.
 - [`shipwright/evals/`](shipwright/evals/) holds behavioural scenarios. Run them with `claude plugin eval ./shipwright --allow-tools Read Write Edit Bash --no-publish`.
 - [`docs/`](docs/) is the website, served by GitHub Pages from the `docs` folder.

@@ -13,6 +13,10 @@ For something going on right now: a delivery, a workout, a game score, a timer.
 - `NSSupportsLiveActivities` set to YES in the app's Info.plist. No special entitlement for local updates.
 - Push updates from a server need push notifications set up; start with updates from the app.
 
+## The look
+
+The Lock Screen is glass now: the clock, notifications and widgets all sit on it. A Live Activity painted in a solid brand colour sticks out. Let the card be glass like its neighbours, keep the app's accent colour for the one number that matters, and check it over a bright wallpaper and a dark one: a darker tint under the glass keeps that number readable. The Dynamic Island stays black; that's the system's.
+
 ## The gotchas
 
 - A Live Activity lasts up to about eight hours, and then iOS ends it. Plan the end state.

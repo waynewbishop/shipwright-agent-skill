@@ -36,7 +36,7 @@ Show the widget at each size, and the notification's words, as a design before b
 
 ## Done when
 
-The notification arrives on a phone at the right time, and the widget shows real data from the app.
+The notification arrives on a phone at the right time, and the widget shows real data from the app. If the app needs neither, mark this stop not needed in `ROAD.md` and move on.
 
 ## Homework
 

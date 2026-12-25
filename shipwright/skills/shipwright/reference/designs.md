@@ -27,4 +27,4 @@ Either way:
 
 ## Keep it honest
 
-Draw what the app will really do, with Apple's real controls (tab bars, sheets, lists), so nothing in the design is impossible to build. Don't copy another company's app.
+Draw what the app will really do, with Apple's real controls (tab bars, sheets, lists), so nothing in the design is impossible to build. Draw bars, buttons and Lock Screen cards as Liquid Glass over real content, as the phone will show them, not as solid blocks of colour, and check the main number still reads over a busy background. Don't copy another company's app.

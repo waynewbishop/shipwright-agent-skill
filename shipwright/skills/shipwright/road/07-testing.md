@@ -25,6 +25,7 @@ import Testing
 
 @Test("A pause doesn't count")
 func pauseIsLeftOut() {
+    // An illustration: sampleSession stands for a test helper in their project.
     let session = sampleSession(minutes: 55, paused: 6)
     #expect(session.counted == 49 * 60)
 }
@@ -41,11 +42,15 @@ func pauseIsLeftOut() {
 
 - "1200.0 is not equal to 1200": times are decimals with tiny rounding errors. Compare within a tolerance, `abs(a - b) < 0.001`.
 - The Simulator lies: no real motion, no real background, no real performance. Test on a phone.
-- Tests that depend on today's date break tomorrow. Pass the date in.
+- Tests that depend on today's date break tomorrow. Pass the date and time zone in.
+- Tests that run in parallel mustn't share a saved file or other global state. Give each its own.
+- Test the unhappy paths too: permission said no, nothing saved yet, a file that won't load, no network.
+- Check it for everyone: VoiceOver reads every button, the largest text size still fits, colours have enough contrast, and Reduce Motion is respected.
+- Only call a test passed if it ran. If you can't run it, say so.
 
 ## Done when
 
-The things that would embarrass them have tests, `⌘U` is green, and the app is on TestFlight with at least one other person trying it.
+The things that would embarrass them have tests, `⌘U` is green, and the app has run on a real phone. If it's going to the App Store, it's on TestFlight with at least one other person trying it; if it's only for their own phone, their phone is enough.
 
 ## Homework
 

@@ -15,10 +15,13 @@ Say the left column first. Name the right column once it clicks, so they can sea
 | Do this every second | A `Timer` |
 | The one worker who draws the screen | The main thread, the main actor |
 | Wait without freezing | `async` and `await` |
+| Do heavy work somewhere other than the screen's worker | Off the main actor, `@concurrent` |
 | Only one thing may touch this at a time | An actor |
 | Work iOS runs when it chooses | A background task |
 | Saving things as a simple file | `Codable` and JSON |
+| A save point for the whole project | A Git commit |
 | A real database for your app | SwiftData |
+| See-through glass the controls float on | Liquid Glass, `.glassEffect()` |
 | Each thing you build | A target |
 | The app's ID card | Info.plist |
 | A special power Apple must allow | A capability, an entitlement |

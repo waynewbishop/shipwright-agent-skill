@@ -22,7 +22,9 @@ Prefer the least revealing source that does the job. If it can work without loca
 ## The gotchas
 
 - The Simulator can't test any of this honestly. Use a real phone and real walks or drives.
-- Record raw readings in debug builds to check your rules against what really happened, and keep that out of Release.
+- Start with made-up readings in tests. If raw readings are needed to check the rules against a real walk or drive, record only what's needed, in debug builds only, kept on the phone for a few days, and never share the file without asking. Keep it out of Release.
+- Plan for permission refused, approximate location, readings that are late or missing, and iOS pausing the app in the background. The app should still say something useful.
+- With HealthKit, no data doesn't prove they said no. With motion activity, read its confidence: it guesses, and sometimes wrongly.
 
 ## Homework
 
